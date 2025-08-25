@@ -3,13 +3,11 @@ package week2.ClassPracticeProblems;
 public class StringPerformanceComparision {
     public static void main(String[] args) {
         System.out.println("=== PERFORMANCE COMPARISON ===");
-
         // String
         long startTime = System.nanoTime();
         concatenateWithString(10000);
         long endTime = System.nanoTime();
         System.out.println("String: " + (endTime - startTime) + " ns");
-
         // StringBuilder
         startTime = System.nanoTime();
         concatenateWithStringBuilder(10000);
